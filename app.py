@@ -15,7 +15,7 @@ import pandas as pd
 import joblib
 
 # Load the trained model
-model = joblib.load("model.pkl")
+model = joblib.load("titanic_model.pkl")
 
 st.set_page_config(page_title="Titanic Survival Predictor", page_icon="🚢")
 
