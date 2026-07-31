@@ -89,7 +89,7 @@ Try the deployed application here:
 
 **Streamlit App**
 
-[Titanic Survival Predictor](https://titanic-survival2-djfta6cviw6ctvavp7f7d7.streamlit.app/?utm_source=chatgpt.com)
+https://purchase-prediction-bv4jsvrxuve3pgmvnodrqe.streamlit.app/
 
 ---
 
@@ -97,7 +97,8 @@ Try the deployed application here:
 
 Source code is available on GitHub:
 
-[Titanic-Survival2 Repository](https://github.com/Shahzadtextilian/Titanic-Survival2.git?utm_source=chatgpt.com)
+https://github.com/Shahzadtextilian/Titanic-Survival2.git
+
 
 ---
 
